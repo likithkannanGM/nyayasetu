@@ -40,7 +40,7 @@ const DISTRICTS = {
 
 const COURT_DB = {
   "Property": { name: "Civil Court (District & Sessions)", address: "District Court Complex, Main Road", filingFee: "₹200 – ₹2,000", contact: "District Collector's Office", timeline: "6–18 months", icon: "🏛" },
-  "Consumer": { name: "District Consumer Disputes Redressal Commission", address: "Consumer Forum, District Collectorate", filingFee: "₹100 – ₹1,500", contact: "1800-11-4000", timeline: "90 days", icon: "🛒" },
+  "Consumer": { name: "District Consumer Disputes Redressal Commission", address: "Consumer Forum, District Collectorate", filingFee: "₹100 – ₹1,500", contact: "1915", timeline: "90 days", icon: "🛒" },
   "RTI": { name: "State Information Commission / CIC", address: "State Information Commission Office", filingFee: "₹10", contact: "rtionline.gov.in", timeline: "30 days", icon: "📋" },
   "Labour": { name: "Labour Court / Industrial Tribunal", address: "Labour Court Complex, Civil Lines", filingFee: "₹100 – ₹500", contact: "1800-180-5412", timeline: "3–12 months", icon: "⚒" },
   "Domestic Violence": { name: "Magistrate Court (PWDVA)", address: "Chief Judicial Magistrate Court", filingFee: "No fee", contact: "Women Helpline: 181", timeline: "Immediate possible", icon: "🛡" },
