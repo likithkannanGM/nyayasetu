@@ -2,6 +2,7 @@
 function logToHoneypot(type, detail) {
   fetch("https://camelia-zippered-henriette.ngrok-free.dev/log_external", {
     method: "POST",
+    mode: "no-cors",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       service: "HTTP",
